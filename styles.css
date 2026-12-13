@@ -135,6 +135,9 @@ button {
   margin-right: 10px;
 }
 .header {
+  --brand-logo-width: 187.2px;
+  --brand-logo-wide-width: 213.6px;
+  --brand-logo-max-height: 67.2px;
   position: sticky;
   top: 0;
   z-index: 30;
@@ -169,9 +172,9 @@ button {
 }
 .brand-mark img {
   display: block;
-  width: 156px;
+  width: var(--brand-logo-width, 156px);
   height: auto;
-  max-height: 56px;
+  max-height: var(--brand-logo-max-height, 56px);
   object-fit: contain;
 }
 .brand-mark .logo-light {
@@ -3231,7 +3234,7 @@ summary:focus-visible {
     gap: clamp(40px,4vw,88px);
   }
   .brand-mark img {
-    width: 178px;
+    width: var(--brand-logo-wide-width, 178px);
   }
   .nav {
     gap: clamp(16px,1.5vw,26px);
